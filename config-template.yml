@@ -1,0 +1,15 @@
+# Role Pack Compiler Configuration Template
+# Copy this file to role-pack-compiler-config.yml and customize for your project.
+
+role_packs:
+  directory: ".role"
+
+selection:
+  active_role: "developer"
+  active_variants:
+    - "generic"
+
+compiler:
+  generate_prompt_file: true
+  merge_mode: true
+

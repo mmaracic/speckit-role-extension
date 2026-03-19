@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.specify/
+.github/copilot-instructions.md
+.github/prompts/
+

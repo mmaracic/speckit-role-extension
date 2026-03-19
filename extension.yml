@@ -1,0 +1,42 @@
+schema_version: "1.0"
+
+extension:
+  id: "role-pack-compiler"
+  name: "Role Pack Compiler"
+  version: "0.1.0"
+  description: "Compiles markdown role packs into Spec Kit constitution, templates, and Copilot instructions."
+  author: "Local Development"
+  repository: "https://github.com/example/role-pack-compiler"
+  license: "MIT"
+  homepage: "https://github.com/example/role-pack-compiler"
+
+requires:
+  speckit_version: ">=0.1.0"
+
+provides:
+  commands:
+    - name: "speckit.role-pack-compiler.compile"
+      file: "commands/compile.md"
+      description: "Compile .role packs into Spec Kit and Copilot files"
+      aliases: ["speckit.roles.compile"]
+    - name: "speckit.role-pack-compiler.validate"
+      file: "commands/validate.md"
+      description: "Validate role packs and planned merge targets without writing files"
+  config:
+    - name: "role-pack-compiler-config.yml"
+      template: "config-template.yml"
+      description: "Role pack compiler configuration"
+      required: true
+
+tags:
+  - "roles"
+  - "constitution"
+  - "templates"
+  - "copilot"
+  - "validation"
+
+defaults:
+  compiler:
+    generate_prompt_file: true
+    merge_mode: true
+
